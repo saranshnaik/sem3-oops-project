@@ -1,0 +1,16 @@
+.git
+.github
+scripts
+*.mdj
+*.mfj
+*.jpg
+*.png
+*.svg
+*.pdf
+*.txt
+!requirements.txt
+.env
+.env.*
+test.py
+test2.py
+reference.py
