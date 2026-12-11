@@ -1,0 +1,46 @@
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/.dockerignore
+!/.gitattributes
+!/.github/
+/.github/*
+!/.github/workflows/
+!/.gitignore
+!/\[FINAL CLASS\] new_kshtiz.mdj
+!/\[FINAL USECASE\] fINAL FINAL.mdj
+!/Class diagram.mdj
+!/Class_diagram.mdj
+!/classdiagram 2.mdj
+!/classdiagram2.mdj
+!/Dockerfile
+!/final classes_ new.mdj
+!/Finalppt.pdf
+!/finalusecase.mdj
+!/Fragment1.mfj
+!/Fragment2.mfj
+!/Fragmentkshtiz.mfj
+!/Fragmentshailendar.mfj
+!/general_log.txt
+!/logs.txt
+!/project.py
+!/PyWhatKit_DB.txt
+!/README.md
+!/reference.py
+!/requirements.txt
+!/scripts/
+!/test.py
+!/test2.py
+!/tests/
+!/Use-case_basic.mdj
+!/Voice Assistance Class Diagram.jpg
+!/Voice Assistance.svg
+!/Voice Assistant Classes.jpg
+!/Voice Assistant classes.png
+!/Voice Assistant.svg
+!/VoiceAssistant usecase.jpg
+!/VoiceAssistant.jpg
+!/VoiceAssistant.png
+
+# Generated inside the allowed folders
+__pycache__/
+*.py[cod]
