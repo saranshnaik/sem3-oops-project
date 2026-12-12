@@ -99,7 +99,7 @@ tests/                headless unit tests (fake assistant; only pyautogui and py
 requirements.txt      pip dependencies
 reference.py, test.py, test2.py   earlier drafts and experiments
 *.mdj, *.mfj, *.jpg, *.png, *.svg, *.pdf   UML class/use-case diagrams, fragments and the final presentation (many are duplicates)
-logs.txt, general_log.txt, PyWhatKit_DB.txt   logs created while developing
+(logs.txt is created at run time next to project.py and is not tracked)
 Dockerfile, scripts/smoke-test.sh, .github/workflows/docker.yml
 ```
 
@@ -109,8 +109,8 @@ N/A: no evaluation. The 9 unit tests pass in the container.
 
 ## Limitations & roadmap
 
-- **A free OpenWeatherMap API key is hard-coded in `project.py` and `test.py`, and it is also in the Git history. Revoke it and load a new one from an environment variable.** (I did not change the code in this rework.)
-- **`PyWhatKit_DB.txt` is committed and contains phone numbers and messages of people other than the author.** Consider removing it from the repository.
+- **A free OpenWeatherMap API key is hard-coded in `project.py` and `test.py`, and it is also in the Git history. Revoke it and load a new one from an environment variable.** (The code was left unchanged.)
+- `PyWhatKit_DB.txt` (phone numbers and messages of people other than the author) is no longer tracked, but it is still in the Git history.
 - Windows-oriented; voice input and output cannot be tested in Docker.
 - Several features depend on third-party web services that can change or go away.
 - Roadmap: read the weather key from the environment, a `.gitignore` for log files, tests for more commands (with mocked services), a cross-platform music player.
